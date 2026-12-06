@@ -18,29 +18,28 @@
 <text class="title" x="20" y="32">MONTHLY ACTIVITY</text>
 
 <line class="rail" x1="20" y1="172" x2="380" y2="172"/>
-<text class="tick" x="32.9" y="192" text-anchor="middle">Nov</text>
-<text class="tick" x="58.6" y="192" text-anchor="middle">Dec</text>
-<path class="bar grow" style="animation-delay:35ms" d="M48.7 172V99.8Q48.7 96.8 51.7 96.8H65.4Q68.4 96.8 68.4 99.8V172Z"/>
-<text class="tick" x="84.3" y="192" text-anchor="middle">Jan</text>
-<path class="bar grow" style="animation-delay:70ms" d="M74.4 172V156.2Q74.4 153.2 77.4 153.2H91.1Q94.1 153.2 94.1 156.2V172Z"/>
-<text class="tick" x="110.0" y="192" text-anchor="middle">Feb</text>
-<path class="bar grow" style="animation-delay:105ms" d="M100.1 172V169.9Q100.1 166.9 103.1 166.9H116.9Q119.9 166.9 119.9 169.9V172Z"/>
-<text class="tick" x="135.7" y="192" text-anchor="middle">Mar</text>
-<path class="bar grow" style="animation-delay:140ms" d="M125.9 172V122.9Q125.9 119.9 128.9 119.9H142.6Q145.6 119.9 145.6 122.9V172Z"/>
-<text class="tick" x="161.4" y="192" text-anchor="middle">Apr</text>
-<path class="bar grow" style="animation-delay:175ms" d="M151.6 172V145.1Q151.6 142.1 154.6 142.1H168.3Q171.3 142.1 171.3 145.1V172Z"/>
-<text class="tick" x="187.1" y="192" text-anchor="middle">May</text>
-<path class="bar grow" style="animation-delay:210ms" d="M177.3 172V159.6Q177.3 156.6 180.3 156.6H194.0Q197.0 156.6 197.0 159.6V172Z"/>
-<text class="tick" x="212.9" y="192" text-anchor="middle">Jun</text>
-<path class="bar grow" style="animation-delay:245ms" d="M203.0 172V172.0Q203.0 169.0 206.0 169.0H219.7Q222.7 169.0 222.7 172.0V172Z"/>
-<text class="tick" x="238.6" y="192" text-anchor="middle">Jul</text>
-<text class="tick" x="264.3" y="192" text-anchor="middle">Aug</text>
-<text class="tick" x="290.0" y="192" text-anchor="middle">Sep</text>
-<path class="bar grow" style="animation-delay:350ms" d="M280.1 172V169.0Q280.1 166.0 283.1 166.0H296.9Q299.9 166.0 299.9 169.0V172Z"/>
-<text class="tick" x="315.7" y="192" text-anchor="middle">Oct</text>
-<path class="bar grow" style="animation-delay:385ms" d="M305.9 172V147.6Q305.9 144.6 308.9 144.6H322.6Q325.6 144.6 325.6 147.6V172Z"/>
-<text class="tick" x="341.4" y="192" text-anchor="middle">Nov</text>
-<path class="bar grow" style="animation-delay:420ms" d="M331.6 172V69.0Q331.6 66.0 334.6 66.0H348.3Q351.3 66.0 351.3 69.0V172Z"/>
-<text class="small" x="341.4" y="59.0" text-anchor="middle">124</text>
-<text class="tick" x="367.1" y="192" text-anchor="middle">Dec</text>
+<text class="tick" x="33.8" y="192" text-anchor="middle">Dec</text>
+<path class="bar grow" style="animation-delay:0ms" d="M23.0 172V108.3Q23.0 105.3 26.0 105.3H41.7Q44.7 105.3 44.7 108.3V172Z"/>
+<text class="tick" x="61.5" y="192" text-anchor="middle">Jan</text>
+<path class="bar grow" style="animation-delay:35ms" d="M50.7 172V156.2Q50.7 153.2 53.7 153.2H69.4Q72.4 153.2 72.4 156.2V172Z"/>
+<text class="tick" x="89.2" y="192" text-anchor="middle">Feb</text>
+<path class="bar grow" style="animation-delay:70ms" d="M78.4 172V169.9Q78.4 166.9 81.4 166.9H97.1Q100.1 166.9 100.1 169.9V172Z"/>
+<text class="tick" x="116.9" y="192" text-anchor="middle">Mar</text>
+<path class="bar grow" style="animation-delay:105ms" d="M106.1 172V122.9Q106.1 119.9 109.1 119.9H124.8Q127.8 119.9 127.8 122.9V172Z"/>
+<text class="tick" x="144.6" y="192" text-anchor="middle">Apr</text>
+<path class="bar grow" style="animation-delay:140ms" d="M133.8 172V145.1Q133.8 142.1 136.8 142.1H152.5Q155.5 142.1 155.5 145.1V172Z"/>
+<text class="tick" x="172.3" y="192" text-anchor="middle">May</text>
+<path class="bar grow" style="animation-delay:175ms" d="M161.5 172V159.6Q161.5 156.6 164.5 156.6H180.2Q183.2 156.6 183.2 159.6V172Z"/>
+<text class="tick" x="200.0" y="192" text-anchor="middle">Jun</text>
+<path class="bar grow" style="animation-delay:210ms" d="M189.2 172V172.0Q189.2 169.0 192.2 169.0H207.8Q210.8 169.0 210.8 172.0V172Z"/>
+<text class="tick" x="227.7" y="192" text-anchor="middle">Jul</text>
+<text class="tick" x="255.4" y="192" text-anchor="middle">Aug</text>
+<text class="tick" x="283.1" y="192" text-anchor="middle">Sep</text>
+<path class="bar grow" style="animation-delay:315ms" d="M272.2 172V169.0Q272.2 166.0 275.2 166.0H290.9Q293.9 166.0 293.9 169.0V172Z"/>
+<text class="tick" x="310.8" y="192" text-anchor="middle">Oct</text>
+<path class="bar grow" style="animation-delay:350ms" d="M299.9 172V147.6Q299.9 144.6 302.9 144.6H318.6Q321.6 144.6 321.6 147.6V172Z"/>
+<text class="tick" x="338.5" y="192" text-anchor="middle">Nov</text>
+<path class="bar grow" style="animation-delay:385ms" d="M327.6 172V69.0Q327.6 66.0 330.6 66.0H346.3Q349.3 66.0 349.3 69.0V172Z"/>
+<text class="small" x="338.5" y="59.0" text-anchor="middle">124</text>
+<text class="tick" x="366.2" y="192" text-anchor="middle">Dec</text>
 </svg>

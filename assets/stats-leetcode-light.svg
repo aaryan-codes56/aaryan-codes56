@@ -20,15 +20,15 @@
 <text class="value" x="20" y="76">148</text>
 <text class="muted" x="74" y="76">problems solved</text>
 <text class="small" x="20" y="110">Easy</text>
-<text class="small" x="380" y="110" text-anchor="end">65 / 978</text>
+<text class="small" x="380" y="110" text-anchor="end">65 / 979</text>
 <rect class="track" x="20" y="116" width="360" height="6" rx="3"/>
 <rect class="fill" style="animation-delay:0ms" x="20" y="116" width="23.9" height="6" rx="3" fill="#9a6700"/>
 <text class="small" x="20" y="144">Medium</text>
-<text class="small" x="380" y="144" text-anchor="end">70 / 2155</text>
+<text class="small" x="380" y="144" text-anchor="end">70 / 2160</text>
 <rect class="track" x="20" y="150" width="360" height="6" rx="3"/>
 <rect class="fill" style="animation-delay:70ms" x="20" y="150" width="11.7" height="6" rx="3" fill="#9a6700"/>
 <text class="small" x="20" y="178">Hard</text>
-<text class="small" x="380" y="178" text-anchor="end">13 / 996</text>
+<text class="small" x="380" y="178" text-anchor="end">13 / 998</text>
 <rect class="track" x="20" y="184" width="360" height="6" rx="3"/>
 <rect class="fill" style="animation-delay:140ms" x="20" y="184" width="4.7" height="6" rx="3" fill="#9a6700"/>
 </svg>
