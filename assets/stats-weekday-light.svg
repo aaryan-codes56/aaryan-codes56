@@ -20,17 +20,17 @@
 <line class="rail" x1="20" y1="172" x2="380" y2="172"/>
 <text class="tick" x="45.7" y="192" text-anchor="middle">Mon</text>
 <path class="bar grow" style="animation-delay:0ms" d="M33.7 172V69.0Q33.7 66.0 36.7 66.0H54.7Q57.7 66.0 57.7 69.0V172Z"/>
-<text class="small" x="45.7" y="59.0" text-anchor="middle">125</text>
+<text class="small" x="45.7" y="59.0" text-anchor="middle">124</text>
 <text class="tick" x="97.1" y="192" text-anchor="middle">Tue</text>
-<path class="bar grow" style="animation-delay:35ms" d="M85.1 172V145.3Q85.1 142.3 88.1 142.3H106.1Q109.1 142.3 109.1 145.3V172Z"/>
+<path class="bar grow" style="animation-delay:35ms" d="M85.1 172V145.1Q85.1 142.1 88.1 142.1H106.1Q109.1 142.1 109.1 145.1V172Z"/>
 <text class="tick" x="148.6" y="192" text-anchor="middle">Wed</text>
-<path class="bar grow" style="animation-delay:70ms" d="M136.6 172V117.3Q136.6 114.3 139.6 114.3H157.6Q160.6 114.3 160.6 117.3V172Z"/>
+<path class="bar grow" style="animation-delay:70ms" d="M136.6 172V116.9Q136.6 113.9 139.6 113.9H157.6Q160.6 113.9 160.6 116.9V172Z"/>
 <text class="tick" x="200.0" y="192" text-anchor="middle">Thu</text>
-<path class="bar grow" style="animation-delay:105ms" d="M188.0 172V146.2Q188.0 143.2 191.0 143.2H209.0Q212.0 143.2 212.0 146.2V172Z"/>
+<path class="bar grow" style="animation-delay:105ms" d="M188.0 172V145.9Q188.0 142.9 191.0 142.9H209.0Q212.0 142.9 212.0 145.9V172Z"/>
 <text class="tick" x="251.4" y="192" text-anchor="middle">Fri</text>
 <path class="bar grow" style="animation-delay:140ms" d="M239.4 172V168.2Q239.4 165.2 242.4 165.2H260.4Q263.4 165.2 263.4 168.2V172Z"/>
 <text class="tick" x="302.9" y="192" text-anchor="middle">Sat</text>
-<path class="bar grow" style="animation-delay:175ms" d="M290.9 172V140.2Q290.9 137.2 293.9 137.2H311.9Q314.9 137.2 314.9 140.2V172Z"/>
+<path class="bar grow" style="animation-delay:175ms" d="M290.9 172V140.0Q290.9 137.0 293.9 137.0H311.9Q314.9 137.0 314.9 140.0V172Z"/>
 <text class="tick" x="354.3" y="192" text-anchor="middle">Sun</text>
-<path class="bar grow" style="animation-delay:210ms" d="M342.3 172V112.2Q342.3 109.2 345.3 109.2H363.3Q366.3 109.2 366.3 112.2V172Z"/>
+<path class="bar grow" style="animation-delay:210ms" d="M342.3 172V111.7Q342.3 108.7 345.3 108.7H363.3Q366.3 108.7 366.3 111.7V172Z"/>
 </svg>
