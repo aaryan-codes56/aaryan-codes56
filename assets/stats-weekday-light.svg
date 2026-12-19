@@ -30,7 +30,7 @@
 <text class="tick" x="251.4" y="192" text-anchor="middle">Fri</text>
 <path class="bar grow" style="animation-delay:140ms" d="M239.4 172V167.0Q239.4 164.0 242.4 164.0H260.4Q263.4 164.0 263.4 167.0V172Z"/>
 <text class="tick" x="302.9" y="192" text-anchor="middle">Sat</text>
-<path class="bar grow" style="animation-delay:175ms" d="M290.9 172V139.4Q290.9 136.4 293.9 136.4H311.9Q314.9 136.4 314.9 139.4V172Z"/>
+<path class="bar grow" style="animation-delay:175ms" d="M290.9 172V134.0Q290.9 131.0 293.9 131.0H311.9Q314.9 131.0 314.9 134.0V172Z"/>
 <text class="tick" x="354.3" y="192" text-anchor="middle">Sun</text>
 <path class="bar grow" style="animation-delay:210ms" d="M342.3 172V110.0Q342.3 107.0 345.3 107.0H363.3Q366.3 107.0 366.3 110.0V172Z"/>
 </svg>
