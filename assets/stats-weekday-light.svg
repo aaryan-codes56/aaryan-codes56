@@ -20,17 +20,17 @@
 <line class="rail" x1="20" y1="172" x2="380" y2="172"/>
 <text class="tick" x="45.7" y="192" text-anchor="middle">Mon</text>
 <path class="bar grow" style="animation-delay:0ms" d="M33.7 172V69.0Q33.7 66.0 36.7 66.0H54.7Q57.7 66.0 57.7 69.0V172Z"/>
-<text class="small" x="45.7" y="59.0" text-anchor="middle">119</text>
+<text class="small" x="45.7" y="59.0" text-anchor="middle">120</text>
 <text class="tick" x="97.1" y="192" text-anchor="middle">Tue</text>
-<path class="bar grow" style="animation-delay:35ms" d="M85.1 172V148.3Q85.1 145.3 88.1 145.3H106.1Q109.1 145.3 109.1 148.3V172Z"/>
+<path class="bar grow" style="animation-delay:35ms" d="M85.1 172V148.5Q85.1 145.5 88.1 145.5H106.1Q109.1 145.5 109.1 148.5V172Z"/>
 <text class="tick" x="148.6" y="192" text-anchor="middle">Wed</text>
-<path class="bar grow" style="animation-delay:70ms" d="M136.6 172V113.5Q136.6 110.5 139.6 110.5H157.6Q160.6 110.5 160.6 113.5V172Z"/>
+<path class="bar grow" style="animation-delay:70ms" d="M136.6 172V114.1Q136.6 111.1 139.6 111.1H157.6Q160.6 111.1 160.6 114.1V172Z"/>
 <text class="tick" x="200.0" y="192" text-anchor="middle">Thu</text>
-<path class="bar grow" style="animation-delay:105ms" d="M188.0 172V146.5Q188.0 143.5 191.0 143.5H209.0Q212.0 143.5 212.0 146.5V172Z"/>
+<path class="bar grow" style="animation-delay:105ms" d="M188.0 172V146.7Q188.0 143.7 191.0 143.7H209.0Q212.0 143.7 212.0 146.7V172Z"/>
 <text class="tick" x="251.4" y="192" text-anchor="middle">Fri</text>
-<path class="bar grow" style="animation-delay:140ms" d="M239.4 172V167.0Q239.4 164.0 242.4 164.0H260.4Q263.4 164.0 263.4 167.0V172Z"/>
+<path class="bar grow" style="animation-delay:140ms" d="M239.4 172V167.1Q239.4 164.1 242.4 164.1H260.4Q263.4 164.1 263.4 167.1V172Z"/>
 <text class="tick" x="302.9" y="192" text-anchor="middle">Sat</text>
-<path class="bar grow" style="animation-delay:175ms" d="M290.9 172V132.2Q290.9 129.2 293.9 129.2H311.9Q314.9 129.2 314.9 132.2V172Z"/>
+<path class="bar grow" style="animation-delay:175ms" d="M290.9 172V132.6Q290.9 129.6 293.9 129.6H311.9Q314.9 129.6 314.9 132.6V172Z"/>
 <text class="tick" x="354.3" y="192" text-anchor="middle">Sun</text>
-<path class="bar grow" style="animation-delay:210ms" d="M342.3 172V111.8Q342.3 108.8 345.3 108.8H363.3Q366.3 108.8 366.3 111.8V172Z"/>
+<path class="bar grow" style="animation-delay:210ms" d="M342.3 172V112.3Q342.3 109.3 345.3 109.3H363.3Q366.3 109.3 366.3 112.3V172Z"/>
 </svg>
