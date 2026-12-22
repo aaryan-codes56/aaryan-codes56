@@ -42,5 +42,5 @@
 <path class="bar grow" style="animation-delay:385ms" d="M327.6 172V69.0Q327.6 66.0 330.6 66.0H346.3Q349.3 66.0 349.3 69.0V172Z"/>
 <text class="small" x="338.5" y="59.0" text-anchor="middle">124</text>
 <text class="tick" x="366.2" y="192" text-anchor="middle">Dec</text>
-<path class="bar grow" style="animation-delay:420ms" d="M355.3 172V160.5Q355.3 157.5 358.3 157.5H374.0Q377.0 157.5 377.0 160.5V172Z"/>
+<path class="bar grow" style="animation-delay:420ms" d="M355.3 172V159.6Q355.3 156.6 358.3 156.6H374.0Q377.0 156.6 377.0 159.6V172Z"/>
 </svg>
