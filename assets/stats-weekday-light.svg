@@ -26,9 +26,9 @@
 <text class="tick" x="148.6" y="192" text-anchor="middle">Wed</text>
 <path class="bar grow" style="animation-delay:70ms" d="M136.6 172V114.6Q136.6 111.6 139.6 111.6H157.6Q160.6 111.6 160.6 114.6V172Z"/>
 <text class="tick" x="200.0" y="192" text-anchor="middle">Thu</text>
-<path class="bar grow" style="animation-delay:105ms" d="M188.0 172V142.6Q188.0 139.6 191.0 139.6H209.0Q212.0 139.6 212.0 142.6V172Z"/>
+<path class="bar grow" style="animation-delay:105ms" d="M188.0 172V141.7Q188.0 138.7 191.0 138.7H209.0Q212.0 138.7 212.0 141.7V172Z"/>
 <text class="tick" x="251.4" y="192" text-anchor="middle">Fri</text>
-<path class="bar grow" style="animation-delay:140ms" d="M239.4 172V167.1Q239.4 164.1 242.4 164.1H260.4Q263.4 164.1 263.4 167.1V172Z"/>
+<path class="bar grow" style="animation-delay:140ms" d="M239.4 172V162.7Q239.4 159.7 242.4 159.7H260.4Q263.4 159.7 263.4 162.7V172Z"/>
 <text class="tick" x="302.9" y="192" text-anchor="middle">Sat</text>
 <path class="bar grow" style="animation-delay:175ms" d="M290.9 172V133.0Q290.9 130.0 293.9 130.0H311.9Q314.9 130.0 314.9 133.0V172Z"/>
 <text class="tick" x="354.3" y="192" text-anchor="middle">Sun</text>
