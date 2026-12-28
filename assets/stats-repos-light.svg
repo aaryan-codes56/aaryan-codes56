@@ -21,18 +21,18 @@
 <text class="small" x="380" y="62" text-anchor="end">64</text>
 <rect class="track" x="20" y="68" width="360" height="6" rx="3"/>
 <rect class="fill" style="animation-delay:0ms" x="20" y="68" width="360.0" height="6" rx="3" fill="#9a6700"/>
-<text class="small" x="20" y="91">portfolio</text>
-<text class="small" x="380" y="91" text-anchor="end">54</text>
+<text class="small" x="20" y="91">turnout</text>
+<text class="small" x="380" y="91" text-anchor="end">46</text>
 <rect class="track" x="20" y="97" width="360" height="6" rx="3"/>
-<rect class="fill" style="animation-delay:70ms" x="20" y="97" width="303.8" height="6" rx="3" fill="#9a6700"/>
-<text class="small" x="20" y="120">turnout</text>
-<text class="small" x="380" y="120" text-anchor="end">46</text>
+<rect class="fill" style="animation-delay:70ms" x="20" y="97" width="258.8" height="6" rx="3" fill="#9a6700"/>
+<text class="small" x="20" y="120">portfolio</text>
+<text class="small" x="380" y="120" text-anchor="end">42</text>
 <rect class="track" x="20" y="126" width="360" height="6" rx="3"/>
-<rect class="fill" style="animation-delay:140ms" x="20" y="126" width="258.8" height="6" rx="3" fill="#9a6700"/>
+<rect class="fill" style="animation-delay:140ms" x="20" y="126" width="236.2" height="6" rx="3" fill="#9a6700"/>
 <text class="small" x="20" y="149">poppin-flea</text>
-<text class="small" x="380" y="149" text-anchor="end">39</text>
+<text class="small" x="380" y="149" text-anchor="end">40</text>
 <rect class="track" x="20" y="155" width="360" height="6" rx="3"/>
-<rect class="fill" style="animation-delay:210ms" x="20" y="155" width="219.4" height="6" rx="3" fill="#9a6700"/>
+<rect class="fill" style="animation-delay:210ms" x="20" y="155" width="225.0" height="6" rx="3" fill="#9a6700"/>
 <text class="small" x="20" y="178">fireWild</text>
 <text class="small" x="380" y="178" text-anchor="end">39</text>
 <rect class="track" x="20" y="184" width="360" height="6" rx="3"/>
