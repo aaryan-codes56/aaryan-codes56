@@ -26,9 +26,9 @@
 <rect class="track" x="20" y="97" width="360" height="6" rx="3"/>
 <rect class="fill" style="animation-delay:70ms" x="20" y="97" width="258.8" height="6" rx="3" fill="#e3b341"/>
 <text class="small" x="20" y="120">poppin-flea</text>
-<text class="small" x="380" y="120" text-anchor="end">44</text>
+<text class="small" x="380" y="120" text-anchor="end">45</text>
 <rect class="track" x="20" y="126" width="360" height="6" rx="3"/>
-<rect class="fill" style="animation-delay:140ms" x="20" y="126" width="247.5" height="6" rx="3" fill="#e3b341"/>
+<rect class="fill" style="animation-delay:140ms" x="20" y="126" width="253.1" height="6" rx="3" fill="#e3b341"/>
 <text class="small" x="20" y="149">portfolio</text>
 <text class="small" x="380" y="149" text-anchor="end">42</text>
 <rect class="track" x="20" y="155" width="360" height="6" rx="3"/>

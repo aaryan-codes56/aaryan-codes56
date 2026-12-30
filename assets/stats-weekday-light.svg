@@ -24,7 +24,7 @@
 <text class="tick" x="97.1" y="192" text-anchor="middle">Tue</text>
 <path class="bar grow" style="animation-delay:35ms" d="M85.1 172V153.9Q85.1 150.9 88.1 150.9H106.1Q109.1 150.9 109.1 153.9V172Z"/>
 <text class="tick" x="148.6" y="192" text-anchor="middle">Wed</text>
-<path class="bar grow" style="animation-delay:70ms" d="M136.6 172V126.6Q136.6 123.6 139.6 123.6H157.6Q160.6 123.6 160.6 126.6V172Z"/>
+<path class="bar grow" style="animation-delay:70ms" d="M136.6 172V125.9Q136.6 122.9 139.6 122.9H157.6Q160.6 122.9 160.6 125.9V172Z"/>
 <text class="tick" x="200.0" y="192" text-anchor="middle">Thu</text>
 <path class="bar grow" style="animation-delay:105ms" d="M188.0 172V148.3Q188.0 145.3 191.0 145.3H209.0Q212.0 145.3 212.0 148.3V172Z"/>
 <text class="tick" x="251.4" y="192" text-anchor="middle">Fri</text>
