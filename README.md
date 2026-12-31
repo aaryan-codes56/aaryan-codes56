@@ -13,6 +13,22 @@ I'm a B.Tech Computer Science and AI student at Newton School of Technology, Ris
 [![LeetCode](https://img.shields.io/badge/LeetCode-21262d?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/DIpiow8PMa/)
 [![Email](https://img.shields.io/badge/Email-21262d?style=flat-square&logo=gmail&logoColor=white)](mailto:aaryankrishna009@gmail.com)
 
+### Skills
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img src="assets/stack-light.svg" width="360" alt="TypeScript, JavaScript, Python, HTML, CSS, React, Next.js, Tailwind CSS, Node.js, Express, FastAPI, Prisma, PostgreSQL, MongoDB, MySQL, Firebase, Git and Vercel.">
+</picture>
+
+| Area | What I use |
+| :-- | :-- |
+| **Full stack** | REST APIs, JWT and role-based auth, Stripe payments and webhooks, Postgres and MongoDB |
+| **AI and ML** | XGBoost, LightGBM, CNNs and U-Nets, RAG pipelines, embeddings, FAISS, Gemini and OpenAI APIs |
+| **Data** | Pandas, NumPy, Tableau, Looker Studio, Excel, Selenium pipelines |
+| **Testing** | Vitest, Playwright, Supertest, GitHub Actions |
+| **Systems** | DNS, TLS, nginx load balancing, Wireshark, Verilog |
+
 ### Selected work
 
 <table>
@@ -70,22 +86,6 @@ A web service on four laptops with its own DNS, HTTPS, load balancing and failov
 
 - [SCMS](https://github.com/AradhyaTiwari10/scms) ([live](https://scms-rust.vercel.app)): campus platform for admins, faculty and students. I built the login API, JWT auth, signup and role-based dashboard.
 - [UK Road Safety Analysis](https://github.com/Deepanshu-Nst/SectionE_G-4_UK-Road-Safety): patterns in about 1.8 million accident records. I worked on the report and presentation.
-
-### Skills
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img src="assets/stack-light.svg" width="360" alt="TypeScript, JavaScript, Python, HTML, CSS, React, Next.js, Tailwind CSS, Node.js, Express, FastAPI, Prisma, PostgreSQL, MongoDB, MySQL, Firebase, Git and Vercel.">
-</picture>
-
-| Area | What I use |
-| :-- | :-- |
-| **Full stack** | REST APIs, JWT and role-based auth, Stripe payments and webhooks, Postgres and MongoDB |
-| **AI and ML** | XGBoost, LightGBM, CNNs and U-Nets, RAG pipelines, embeddings, FAISS, Gemini and OpenAI APIs |
-| **Data** | Pandas, NumPy, Tableau, Looker Studio, Excel, Selenium pipelines |
-| **Testing** | Vitest, Playwright, Supertest, GitHub Actions |
-| **Systems** | DNS, TLS, nginx load balancing, Wireshark, Verilog |
 
 ### Stats
 
