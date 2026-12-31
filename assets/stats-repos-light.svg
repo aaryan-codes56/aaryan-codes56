@@ -22,9 +22,9 @@
 <rect class="track" x="20" y="68" width="360" height="6" rx="3"/>
 <rect class="fill" style="animation-delay:0ms" x="20" y="68" width="360.0" height="6" rx="3" fill="#9a6700"/>
 <text class="small" x="20" y="91">portfolio</text>
-<text class="small" x="380" y="91" text-anchor="end">42</text>
+<text class="small" x="380" y="91" text-anchor="end">44</text>
 <rect class="track" x="20" y="97" width="360" height="6" rx="3"/>
-<rect class="fill" style="animation-delay:70ms" x="20" y="97" width="336.0" height="6" rx="3" fill="#9a6700"/>
+<rect class="fill" style="animation-delay:70ms" x="20" y="97" width="352.0" height="6" rx="3" fill="#9a6700"/>
 <text class="small" x="20" y="120">fireWild</text>
 <text class="small" x="380" y="120" text-anchor="end">39</text>
 <rect class="track" x="20" y="126" width="360" height="6" rx="3"/>
