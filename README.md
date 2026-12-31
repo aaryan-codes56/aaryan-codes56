@@ -6,12 +6,70 @@
 
 I build web products end to end, from the database schema to the interface, and I'm going deeper into applied AI and data engineering.
 
-Recent work includes a next-day wildfire spread model, an AI career guidance platform and a booking system for live events.
+I'm a B.Tech Computer Science and AI student at Newton School of Technology, Rishihood University (class of 2028), and I'm **open to software, data and AI/ML internships**.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-21262d?style=flat-square&logo=vercel&logoColor=white)](https://aaryankrishna.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-21262d?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D&logoColor=white)](https://www.linkedin.com/in/aaryan-krishna-840217317/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-21262d?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/DIpiow8PMa/)
 [![Email](https://img.shields.io/badge/Email-21262d?style=flat-square&logo=gmail&logoColor=white)](mailto:aaryankrishna009@gmail.com)
+
+### Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://rexxai.netlify.app/"><img src="assets/work/rexai.webp" width="100%" alt="RexAI home page with a job posting linked to the matching line on a resume"></a>
+<br><strong>RexAI</strong> · <sub>Solo</sub><br>
+Compares a job posting with your resume and shows what you prove, what's missing and what to fix first. Code checks the AI's quotes and numbers against the originals, and you approve every rewrite.<br>
+<sub>React · Express · MongoDB · Gemini</sub><br>
+<a href="https://rexxai.netlify.app/">Live</a> · <a href="https://aaryankrishna.vercel.app/projects/rexai">Case study</a> · <a href="https://github.com/aaryan-codes56/rex-ai">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.poppinflea.in/"><img src="assets/work/poppin.webp" width="100%" alt="Poppin homepage for the Winter Carnival"></a>
+<br><strong>Poppin</strong> · <sub>Freelance, solo</sub><br>
+Website and organiser dashboard for a flea market brand in Patna. Handles stall enquiries, table bookings, workshops and UPI payment checks for real events.<br>
+<sub>Next.js · Google Sheets API · Cloudinary</sub><br>
+<a href="https://www.poppinflea.in/">Live</a> · <a href="https://aaryankrishna.vercel.app/projects/poppinflea">Case study</a> · <a href="https://github.com/aaryan-codes56/poppin-flea">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/vedant21-ctr/fireWild"><img src="assets/work/firewild.webp" width="100%" alt="Terrain, vegetation, wind and fire maps used to predict the next day's fire"></a>
+<br><strong>fireWild</strong> · <sub>Team</sub><br>
+Predicts where a wildfire will burn the next day, tested on locations and weeks the models never saw. I built the CNN and U-Net models and the data-leakage controls.<br>
+<sub>Python · XGBoost · LightGBM · U-Net</sub><br>
+<a href="https://github.com/vedant21-ctr/fireWild">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://amarasolutions.vercel.app"><img src="assets/work/amara.webp" width="100%" alt="Amara home page with provider availability drawn as bars"></a>
+<br><strong>Amara</strong> · <sub>Solo</sub><br>
+Home-services marketplace where you compare providers by price, rating and free hours. The database itself blocks double bookings, tested with 20 requests for one slot at once.<br>
+<sub>React · Express · Postgres · Clerk</sub><br>
+<a href="https://amarasolutions.vercel.app">Live</a> · <a href="https://aaryankrishna.vercel.app/projects/amara">Case study</a> · <a href="https://github.com/aaryan-codes56/amara-home-service">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/aaryan-codes56/dynamic-branch-prediction-unit"><img src="assets/work/branch-prediction.webp" width="100%" alt="RISC-V pipeline diagram with the prediction unit, above a chart of measured CPI"></a>
+<br><strong>Branch Prediction Unit</strong> · <sub>Team of five</sub><br>
+Verilog branch predictor inside a five-stage RISC-V pipeline, 1.22× faster than always guessing not taken. I coordinated the team and built the CPU pipeline and integration.<br>
+<sub>Verilog · Python · Yosys</sub><br>
+<a href="https://aaryankrishna.vercel.app/projects/branch-prediction">Case study</a> · <a href="https://github.com/aaryan-codes56/dynamic-branch-prediction-unit">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/aaryan-codes56/cn-private-network-teamX"><img src="assets/work/private-network.webp" width="100%" alt="Network diagram of four laptops with backup DNS, standby nginx and two backends"></a>
+<br><strong>Private Network Platform</strong> · <sub>Team of four</sub><br>
+A web service on four laptops with its own DNS, HTTPS, load balancing and failover, and no cloud. I ran the primary DNS, client testing and packet captures.<br>
+<sub>dnsmasq · nginx · TLS 1.3 · Wireshark</sub><br>
+<a href="https://aaryankrishna.vercel.app/projects/private-network">Case study</a> · <a href="https://github.com/aaryan-codes56/cn-private-network-teamX">Code</a>
+</td>
+</tr>
+</table>
+
+**Also contributed to**
+
+- [SCMS](https://github.com/AradhyaTiwari10/scms) ([live](https://scms-rust.vercel.app)): campus platform for admins, faculty and students. I built the login API, JWT auth, signup and role-based dashboard.
+- [UK Road Safety Analysis](https://github.com/Deepanshu-Nst/SectionE_G-4_UK-Road-Safety): patterns in about 1.8 million accident records. I worked on the report and presentation.
 
 ### Skills
 
@@ -21,76 +79,19 @@ Recent work includes a next-day wildfire spread model, an AI career guidance pla
   <img src="assets/stack-light.svg" width="360" alt="TypeScript, JavaScript, Python, HTML, CSS, React, Next.js, Tailwind CSS, Node.js, Express, FastAPI, Prisma, PostgreSQL, MongoDB, MySQL, Firebase, Git and Vercel.">
 </picture>
 
-| Area | What I use it for |
+| Area | What I use |
 | :-- | :-- |
-| **AI and ML** | XGBoost, LightGBM, CNNs and U-Nets, RAG pipelines, embeddings, FAISS, OpenAI API |
-| **Data** | Pandas, NumPy, Tableau, Looker Studio, Excel, data cleaning and reporting |
-| **Automation** | Selenium pipelines with checkpointing and recovery |
-| **Backend** | REST APIs, JWT and role-based auth, Stripe payments and webhooks |
-| **Networking** | DNS, TLS, nginx reverse proxying and load balancing, Wireshark |
-| **Fundamentals** | Data structures and algorithms |
-| **Learning** | System design, deeper machine learning |
-
-### Selected work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/aaryan-codes56/rex-ai"><strong>RexAI</strong></a> · <a href="https://rexxai.netlify.app/">live</a><br>
-Career guidance with AI recommendations, course discovery and a resume builder.<br>
-<sub>React · Express · MongoDB · OpenAI</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/aaryan-codes56/poppin-flea"><strong>PoppinFlea</strong></a> · <a href="https://www.poppinflea.in/">live</a><br>
-Table booking for live events, with per-day capacity limits, email confirmations and an admin check-in dashboard. I also ran branding and social for the event.<br>
-<sub>Next.js · Google Sheets API · Nodemailer</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/aaryan-codes56/brixton-studiox"><strong>Brixton StudioX</strong></a> · <a href="https://brixtonstudiox.vercel.app">live</a><br>
-Agency site with its own lead pipeline: Google Sheets sync, automated emails and an admin dashboard with CSV export.<br>
-<sub>React · Tailwind CSS · Framer Motion</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/aaryan-codes56/amara-home-service"><strong>Amara</strong></a> · <a href="https://amarasolutions.vercel.app">live</a><br>
-Find, compare and book local home service providers.<br>
-<sub>React · Clerk</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/vedant21-ctr/fireWild"><strong>fireWild</strong></a> · team<br>
-Predicts where an active wildfire will burn the next day, tested on held-out locations and weeks. I built the CNN and U-Net models and the data-leakage controls.<br>
-<sub>Python · XGBoost · LightGBM · U-Net</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Deepanshu-Nst/SectionE_G-4_UK-Road-Safety"><strong>UK Road Safety Analysis</strong></a> · team<br>
-Analysis of about 1.8 million UK accident records to find high-risk patterns. I worked on the report and presentation.<br>
-<sub>Python · Pandas · Tableau</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/RahulDwivedi205/G11_DVA_Capstone"><strong>Cardiovascular Risk Analysis</strong></a> · team<br>
-Analysis of about 10,000 patient records, linking lifestyle factors to clinical measures, with a dashboard. I worked on the project files and write-up.<br>
-<sub>Google Sheets · Excel · Python</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/AradhyaTiwari10/scms"><strong>SCMS</strong></a> · <a href="https://scms-rust.vercel.app">live</a> · team<br>
-Campus platform for admins, faculty and students. I built the login API, JWT auth, signup and the role-based dashboard.<br>
-<sub>Next.js · Express · MongoDB · JWT</sub>
-</td>
-</tr>
-</table>
+| **Full stack** | REST APIs, JWT and role-based auth, Stripe payments and webhooks, Postgres and MongoDB |
+| **AI and ML** | XGBoost, LightGBM, CNNs and U-Nets, RAG pipelines, embeddings, FAISS, Gemini and OpenAI APIs |
+| **Data** | Pandas, NumPy, Tableau, Looker Studio, Excel, Selenium pipelines |
+| **Testing** | Vitest, Playwright, Supertest, GitHub Actions |
+| **Systems** | DNS, TLS, nginx load balancing, Wireshark, Verilog |
 
 ### Stats
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-overview-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stats-overview-light.svg"><img src="assets/stats-overview-light.svg" width="400" alt="GitHub totals for the past 12 months"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-monthly-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stats-monthly-light.svg"><img src="assets/stats-monthly-light.svg" width="400" alt="Contributions per month"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-repos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stats-repos-light.svg"><img src="assets/stats-repos-light.svg" width="400" alt="Public repositories with the most commits"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stats-languages-light.svg"><img src="assets/stats-languages-light.svg" width="400" alt="Languages across public repositories"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-weekday-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stats-weekday-light.svg"><img src="assets/stats-weekday-light.svg" width="400" alt="Contributions by weekday"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-leetcode-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stats-leetcode-light.svg"><img src="assets/stats-leetcode-light.svg" width="400" alt="LeetCode problems solved by difficulty"></picture>
 </p>
