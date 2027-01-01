@@ -24,7 +24,7 @@ I'm a B.Tech Computer Science and AI student at Newton School of Technology, Ris
 | Area | What I use |
 | :-- | :-- |
 | **Full stack** | REST APIs, JWT and role-based auth, Stripe payments and webhooks, Postgres and MongoDB |
-| **AI and ML** | XGBoost, LightGBM, CNNs and U-Nets, RAG pipelines, embeddings, FAISS, Gemini and OpenAI APIs |
+| **AI and ML** | PyTorch, Hugging Face, LoRA fine-tuning, ONNX, XGBoost, LightGBM, CNNs and U-Nets, RAG pipelines, embeddings, FAISS, Gemini and OpenAI APIs |
 | **Data** | Pandas, NumPy, Tableau, Looker Studio, Excel, Selenium pipelines |
 | **Testing** | Vitest, Playwright, Supertest, GitHub Actions |
 | **Systems** | DNS, TLS, nginx load balancing, Wireshark, Verilog |
