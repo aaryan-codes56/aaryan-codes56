@@ -41,14 +41,21 @@ Compares a job posting with your resume and shows what you prove, what's missing
 <a href="https://rexxai.netlify.app/">Live</a> · <a href="https://aaryankrishna.vercel.app/projects/rexai">Case study</a> · <a href="https://github.com/aaryan-codes56/rex-ai">Code</a>
 </td>
 <td width="50%" valign="top">
+<a href="https://huggingface.co/spaces/aaryan090606/hinglish-sentiment"><img src="assets/work/mizaaj.webp" width="100%" alt="Mizaaj demo reading a Hinglish sentence as positive with 90 percent confidence"></a>
+<br><strong>Mizaaj</strong> · <sub>Solo</sub><br>
+Reads the mood of Hinglish text. My fine-tuned model scored level with Gemini 3.5 Flash-Lite on 2,970 test tweets (macro F1 0.740 vs 0.735). Shrunk to 280 MB, it runs in your browser.<br>
+<sub>PyTorch · Hugging Face · ONNX · scikit-learn</sub><br>
+<a href="https://huggingface.co/spaces/aaryan090606/hinglish-sentiment">Live</a> · <a href="https://aaryankrishna.vercel.app/projects/mizaaj">Case study</a> · <a href="https://github.com/aaryan-codes56/hinglish-sentiment-model">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://www.poppinflea.in/"><img src="assets/work/poppin.webp" width="100%" alt="Poppin homepage for the Winter Carnival"></a>
 <br><strong>Poppin</strong> · <sub>Freelance, solo</sub><br>
 Website and organiser dashboard for a flea market brand in Patna. Handles stall enquiries, table bookings, workshops and UPI payment checks for real events.<br>
 <sub>Next.js · Google Sheets API · Cloudinary</sub><br>
 <a href="https://www.poppinflea.in/">Live</a> · <a href="https://aaryankrishna.vercel.app/projects/poppinflea">Case study</a> · <a href="https://github.com/aaryan-codes56/poppin-flea">Code</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/vedant21-ctr/fireWild"><img src="assets/work/firewild.webp" width="100%" alt="Terrain, vegetation, wind and fire maps used to predict the next day's fire"></a>
 <br><strong>fireWild</strong> · <sub>Team</sub><br>
@@ -56,6 +63,8 @@ Predicts where a wildfire will burn the next day, tested on locations and weeks 
 <sub>Python · XGBoost · LightGBM · U-Net</sub><br>
 <a href="https://aaryankrishna.vercel.app/projects/firewild">Case study</a> · <a href="https://github.com/vedant21-ctr/fireWild">Code</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://amarasolutions.vercel.app"><img src="assets/work/amara.webp" width="100%" alt="Amara home page with provider availability drawn as bars"></a>
 <br><strong>Amara</strong> · <sub>Solo</sub><br>
@@ -63,8 +72,6 @@ Home-services marketplace where you compare providers by price, rating and free 
 <sub>React · Express · Postgres · Clerk</sub><br>
 <a href="https://amarasolutions.vercel.app">Live</a> · <a href="https://aaryankrishna.vercel.app/projects/amara">Case study</a> · <a href="https://github.com/aaryan-codes56/amara-home-service">Code</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/aaryan-codes56/dynamic-branch-prediction-unit"><img src="assets/work/branch-prediction.webp" width="100%" alt="RISC-V pipeline diagram with the prediction unit, above a chart of measured CPI"></a>
 <br><strong>Branch Prediction Unit</strong> · <sub>Team of five</sub><br>
@@ -72,18 +79,12 @@ Verilog branch predictor inside a five-stage RISC-V pipeline, 1.22× faster than
 <sub>Verilog · Python · Yosys</sub><br>
 <a href="https://aaryankrishna.vercel.app/projects/branch-prediction">Case study</a> · <a href="https://github.com/aaryan-codes56/dynamic-branch-prediction-unit">Code</a>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/aaryan-codes56/cn-private-network-teamX"><img src="assets/work/private-network.webp" width="100%" alt="Network diagram of four laptops with backup DNS, standby nginx and two backends"></a>
-<br><strong>Private Network Platform</strong> · <sub>Team of four</sub><br>
-A web service on four laptops with its own DNS, HTTPS, load balancing and failover, and no cloud. I ran the primary DNS, client testing and packet captures.<br>
-<sub>dnsmasq · nginx · TLS 1.3 · Wireshark</sub><br>
-<a href="https://aaryankrishna.vercel.app/projects/private-network">Case study</a> · <a href="https://github.com/aaryan-codes56/cn-private-network-teamX">Code</a>
-</td>
 </tr>
 </table>
 
 **Also contributed to**
 
+- [Private Network Platform](https://github.com/aaryan-codes56/cn-private-network-teamX) ([case study](https://aaryankrishna.vercel.app/projects/private-network)): a web service on four laptops with its own DNS, HTTPS, load balancing and failover. I ran the primary DNS, client testing and packet captures.
 - [SCMS](https://github.com/AradhyaTiwari10/scms) ([live](https://scms-rust.vercel.app)): campus platform for admins, faculty and students. I built the login API, JWT auth, signup and role-based dashboard.
 - [UK Road Safety Analysis](https://github.com/Deepanshu-Nst/SectionE_G-4_UK-Road-Safety): patterns in about 1.8 million accident records. I worked on the report and presentation.
 
