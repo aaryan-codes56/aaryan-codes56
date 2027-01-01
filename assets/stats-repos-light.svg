@@ -18,23 +18,23 @@
 <text class="title" x="20" y="32">TOP REPOS</text>
 <text class="title" x="380" y="32" text-anchor="end">COMMITS</text>
 <text class="small" x="20" y="62">poppin-flea</text>
-<text class="small" x="380" y="62" text-anchor="end">45</text>
+<text class="small" x="380" y="62" text-anchor="end">46</text>
 <rect class="track" x="20" y="68" width="360" height="6" rx="3"/>
 <rect class="fill" style="animation-delay:0ms" x="20" y="68" width="360.0" height="6" rx="3" fill="#9a6700"/>
 <text class="small" x="20" y="91">portfolio</text>
 <text class="small" x="380" y="91" text-anchor="end">44</text>
 <rect class="track" x="20" y="97" width="360" height="6" rx="3"/>
-<rect class="fill" style="animation-delay:70ms" x="20" y="97" width="352.0" height="6" rx="3" fill="#9a6700"/>
+<rect class="fill" style="animation-delay:70ms" x="20" y="97" width="344.3" height="6" rx="3" fill="#9a6700"/>
 <text class="small" x="20" y="120">fireWild</text>
 <text class="small" x="380" y="120" text-anchor="end">39</text>
 <rect class="track" x="20" y="126" width="360" height="6" rx="3"/>
-<rect class="fill" style="animation-delay:140ms" x="20" y="126" width="312.0" height="6" rx="3" fill="#9a6700"/>
+<rect class="fill" style="animation-delay:140ms" x="20" y="126" width="305.2" height="6" rx="3" fill="#9a6700"/>
 <text class="small" x="20" y="149">dynamic-branch-prediction-unit</text>
 <text class="small" x="380" y="149" text-anchor="end">24</text>
 <rect class="track" x="20" y="155" width="360" height="6" rx="3"/>
-<rect class="fill" style="animation-delay:210ms" x="20" y="155" width="192.0" height="6" rx="3" fill="#9a6700"/>
+<rect class="fill" style="animation-delay:210ms" x="20" y="155" width="187.8" height="6" rx="3" fill="#9a6700"/>
 <text class="small" x="20" y="178">rex-ai</text>
 <text class="small" x="380" y="178" text-anchor="end">21</text>
 <rect class="track" x="20" y="184" width="360" height="6" rx="3"/>
-<rect class="fill" style="animation-delay:280ms" x="20" y="184" width="168.0" height="6" rx="3" fill="#9a6700"/>
+<rect class="fill" style="animation-delay:280ms" x="20" y="184" width="164.3" height="6" rx="3" fill="#9a6700"/>
 </svg>
