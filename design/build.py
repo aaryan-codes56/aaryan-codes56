@@ -225,7 +225,9 @@ SKILLS = [
             "Pandas:pandas",
             "NumPy:numpy",
             "Tableau:tableau",
+            "Looker Studio:looker",
             "Excel:excel",
+            "Selenium",
         ],
     ),
     (
@@ -236,6 +238,7 @@ SKILLS = [
             "Gemini:gemini",
             "OpenAI:openai",
             "scikit-learn:scikit",
+            "RAG",
             "Hugging Face",
             "ONNX",
             "LoRA",
@@ -244,7 +247,10 @@ SKILLS = [
             "FAISS",
         ],
     ),
-    ("Tools", ["Git:git", "GitHub Actions:github", "Vercel:vercel", "Playwright", "Vitest", "Wireshark"]),
+    (
+        "Tools",
+        ["Git:git", "GitHub Actions:github", "Vercel:vercel", "Playwright", "Vitest", "Wireshark"],
+    ),
 ]
 
 

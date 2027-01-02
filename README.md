@@ -25,7 +25,7 @@ I'm a B.Tech Computer Science and AI student at Newton School of Technology, Ris
   <source media="(prefers-color-scheme: light) and (min-width: 601px)" srcset="assets/skills-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark-phone.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/skills-light-phone.svg">
-  <img src="assets/skills-light.svg" width="100%" alt="Skills. Languages: Python, TypeScript, JavaScript, SQL, Verilog. Frontend: React, Next.js, Tailwind CSS, Framer Motion. Backend: Node.js, Express, FastAPI, Stripe, JWT auth. Data: PostgreSQL, MongoDB, MySQL, Prisma, Firebase, Pandas, NumPy, Tableau, Excel. AI and ML: PyTorch, LangGraph, Gemini, OpenAI, scikit-learn, Hugging Face, ONNX, LoRA, XGBoost, LightGBM, FAISS. Tools: Git, GitHub Actions, Vercel, Playwright, Vitest, Wireshark.">
+  <img src="assets/skills-light.svg" width="100%" alt="Skills. Languages: Python, TypeScript, JavaScript, SQL, Verilog. Frontend: React, Next.js, Tailwind CSS, Framer Motion. Backend: Node.js, Express, FastAPI, Stripe, JWT auth. Data: PostgreSQL, MongoDB, MySQL, Prisma, Firebase, Pandas, NumPy, Tableau, Looker Studio, Excel, Selenium. AI and ML: PyTorch, LangGraph, Gemini, OpenAI, scikit-learn, RAG, Hugging Face, ONNX, LoRA, XGBoost, LightGBM, FAISS. Tools: Git, GitHub Actions, Vercel, Playwright, Vitest, Wireshark.">
 </picture>
 </p>
 
