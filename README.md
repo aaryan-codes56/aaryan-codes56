@@ -66,11 +66,11 @@ Website and organiser dashboard for a flea market brand in Patna. Handles stall 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/vedant21-ctr/fireWild"><img src="assets/work/firewild.webp" width="100%" alt="Terrain, vegetation, wind and fire maps used to predict the next day's fire"></a>
+<a href="https://huggingface.co/spaces/aaryan090606/fireWild"><img src="assets/work/firewild.webp" width="100%" alt="Terrain, vegetation, wind and fire maps used to predict the next day's fire"></a>
 <br><strong>fireWild</strong> · <sub>Team</sub><br>
 Predicts where a wildfire will burn the next day, tested on locations and weeks the models never saw. I built the CNN and U-Net models and the data-leakage controls.<br>
 <sub>Python · XGBoost · LightGBM · U-Net</sub><br>
-<a href="https://aaryankrishna.vercel.app/projects/firewild">Case study</a> · <a href="https://github.com/vedant21-ctr/fireWild">Code</a>
+<a href="https://huggingface.co/spaces/aaryan090606/fireWild">Live</a> · <a href="https://aaryankrishna.vercel.app/projects/firewild">Case study</a> · <a href="https://github.com/vedant21-ctr/fireWild">Code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://amarasolutions.vercel.app"><img src="assets/work/amara.webp" width="100%" alt="Amara home page with provider availability drawn as bars"></a>
