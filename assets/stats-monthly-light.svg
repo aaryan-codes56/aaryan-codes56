@@ -44,5 +44,5 @@
 <path class="bar grow" style="animation-delay:420ms" d="M331.6 172V69.0Q331.6 66.0 334.6 66.0H348.3Q351.3 66.0 351.3 69.0V172Z"/>
 <text class="small" x="341.4" y="59.0" text-anchor="middle">206</text>
 <text class="tick" x="367.1" y="192" text-anchor="middle">Jan</text>
-<path class="bar grow" style="animation-delay:455ms" d="M357.3 172V162.1Q357.3 159.1 360.3 159.1H374.0Q377.0 159.1 377.0 162.1V172Z"/>
+<path class="bar grow" style="animation-delay:455ms" d="M357.3 172V152.4Q357.3 149.4 360.3 149.4H374.0Q377.0 149.4 377.0 152.4V172Z"/>
 </svg>
