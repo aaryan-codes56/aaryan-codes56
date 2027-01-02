@@ -1,0 +1,8 @@
+[
+  {"name": "Recount", "line": "Ask a database a question", "shot": "recount.webp"},
+  {"name": "Mizaaj", "line": "Read the mood of Hinglish", "shot": "mizaaj.webp"},
+  {"name": "RexAI", "line": "Check your resume against a job", "shot": "rexai.webp"},
+  {"name": "Poppin", "line": "Run a flea market carnival", "shot": "poppin.webp"},
+  {"name": "Amara", "line": "Book home services", "shot": "amara.webp"},
+  {"name": "fireWild", "line": "Predict where a wildfire spreads", "shot": "firewild.webp"}
+]
